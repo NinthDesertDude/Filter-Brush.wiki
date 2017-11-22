@@ -2,7 +2,7 @@
 Filter Brush is a drawing plugin that lets you "draw" filters (like blurring, sharpening, etc.) using custom brushes with dynamic behavior that changes the settings of the brush as you draw. It's useful for making filtering effects like depth of field or slight distortions, as well as simulating dodge, burn, and similar tools.
 
 ## Install Location
-After putting the *FilterBrush.dll* file in the Effects folder of your Paint.NET installation, you will see it appear under the Effects → Tools menu.  
+After putting the *BrushFilter.dll* file in the Effects folder of your Paint.NET installation, you will see it appear under the Effects → Tools menu.  
 
 ## Using the Plugin
 When you use the plugin, it will load in full-screen mode. The version of the plugin is listed at the top of the screen so you know which version you're using.
@@ -32,6 +32,8 @@ You can right-click the canvas to open a dialog that lets you set the color of t
 ## Tabs
 Each tab has its own settings.  
 *Controls*: This tab is open when you first open the plugin. It displays basic settings, like the brush to use and the buttons to cancel or accept all changes.
+
+*Effect*: This tab lets you select the effect you want to apply from a drop-down list. All built-in effects are supported, and custom effects are automatically loaded from the paint.net Effects folder.
 
 *Jitter*: This tab contains settings to change the brush behavior any time the mouse moves while drawing.
 
@@ -71,6 +73,11 @@ Each tab has its own settings.
 
 *Ok and Cancel*: Once you're done with the plugin, click the Ok button to apply all changes from the plugin and close it. Click cancel to discard those changes instead. You can also press enter if the Controls tab is active to apply the plugin, or escape to cancel it. All settings are saved between uses of the plugin when changes are saved.  
 ![Ok and Cancel](http://i.imgur.com/XsRoB5y.png)
+
+## Effect Tab
+The active effect is shown with an icon (if it has one) in the drop-down menu at the top of the Effect tab. The settings of the effect appear below it and function like most built-in paint.net effect settings.
+
+*Overwrite Mode*: Usually, the effect is drawn on a transparent screen that is merged on top of the original when you stop drawing. In overwrite mode, the effect replaces the pixels on the original canvas instead. This is useful e.g. when you want to blur over transparent areas, and when you're working on a transparent canvas in general.
 
 ## Jitter Tab
 Every time the mouse moves as you draw, a number between 0 and the displayed value for one of these settings is generated. That number is used to change the default setting. This has the effect of visually 'jittering' the brush as you draw.
