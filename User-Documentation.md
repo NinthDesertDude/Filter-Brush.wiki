@@ -120,7 +120,7 @@ Every time the mouse moves as you draw, a number between 0 and the displayed val
 ![Rotate With Mouse](http://i.imgur.com/d1A0ckj.png)
 
 *Symmetry*: You can set symmetrical drawing on so that as you draw, your drawings are mirrored across the horizontal and/or vertical axes. It makes drawing symmetrical objects, like butterflies, much easier.  
-![Symmetry](http://i.imgur.com/E2RIcmT.png)
+![Symmetry](https://i.imgur.com/lfirHk1.png)
 
 *Clear Custom Brushes*: Clicking this button will discard all brushes that you have added. If you use the option to automatically add images from select locations when the plugin starts, it will not change that setting.  
 ![Clear Custom Brushes](http://i.imgur.com/nujiW58.png)
